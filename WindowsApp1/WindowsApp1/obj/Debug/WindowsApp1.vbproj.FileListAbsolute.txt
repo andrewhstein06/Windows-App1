@@ -1,0 +1,12 @@
+G:\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.exe.config
+G:\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.exe
+G:\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.pdb
+G:\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.xml
+G:\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbprojAssemblyReference.cache
+G:\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.Form1.resources
+G:\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.Resources.resources
+G:\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbproj.GenerateResource.cache
+G:\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbproj.CoreCompileInputs.cache
+G:\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.exe
+G:\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.xml
+G:\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.pdb
